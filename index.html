@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cole Looney | Quantitative Research &amp; Machine Learning</title>
+  <meta name="description" content="Cole Looney: physics graduate (First Class, University of Edinburgh) and incoming Master of Financial Engineering student at UC Berkeley Haas. Machine learning, Monte Carlo methods and quantitative finance.">
+  <meta property="og:title" content="Cole Looney | Quantitative Research &amp; Machine Learning">
+  <meta property="og:description" content="Physics → Financial Engineering. Machine learning research, Monte Carlo pricing and market simulation.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#top">Cole Looney</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+      <nav id="nav-links" class="nav-links">
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#research">Research</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a class="nav-cta" href="resume.pdf" target="_blank" rel="noopener">Résumé</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <canvas id="paths" aria-hidden="true"></canvas>
+      <div class="wrap hero-inner">
+        <p class="eyebrow">Physics &rarr; Financial Engineering</p>
+        <h1>Cole Looney</h1>
+        <p class="lede">
+          I build quantitative models, machine-learning pipelines and simulation tools.
+          First Class BSc Physics from the University of Edinburgh; starting the
+          Master of Financial Engineering at <strong>UC Berkeley Haas</strong> in January&nbsp;2027.
+        </p>
+        <ul class="hero-links">
+          <li><a class="btn btn-primary" href="mailto:colelooney@berkeley.edu">Email me</a></li>
+          <li><a class="btn" href="https://github.com/colelooney" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a class="btn" href="https://www.linkedin.com/in/cole-looney" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a class="btn" href="resume.pdf" target="_blank" rel="noopener">Résumé (PDF)</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- HIGHLIGHTS -->
+    <section class="stats" aria-label="Highlights">
+      <div class="wrap stats-grid">
+        <div class="stat">
+          <span class="stat-num">Interspeech&nbsp;2026</span>
+          <span class="stat-label">Co-authored paper, accepted</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">CERN</span>
+          <span class="stat-label">Presented ML results to the ATLAS collaboration</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">~400<small>th</small> / 13.5k</span>
+          <span class="stat-label">IMC Prosperity, 8th in Hong Kong after Round&nbsp;1</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">10&nbsp;min &rarr; &lt;5&nbsp;s</span>
+          <span class="stat-label">Per-file speedup on a 228-hour audio pipeline</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section" id="experience">
+      <div class="wrap">
+        <header class="section-head">
+          <span class="section-num">01</span>
+          <h2>Experience</h2>
+        </header>
+
+        <article class="role">
+          <div class="role-meta">
+            <span class="mono">Jun 2025 – Aug 2025</span>
+            <span class="muted">London, UK</span>
+          </div>
+          <div class="role-body">
+            <h3>Machine Learning Research Intern <span class="at">· Thymia</span></h3>
+            <ul>
+              <li>Built a cloud GPU pipeline on RunPod to batch-process <strong>228 hours</strong> of speech audio across 82,000+ samples from 30,000+ speakers, cutting per-file processing time from ~10 minutes to under 5 seconds.</li>
+              <li>That pipeline made it possible to benchmark 8 voice-cloning models across 5 paralinguistic classification tasks.</li>
+              <li>Developed a preprocessing pipeline on AWS S3 that transcribed, silence-trimmed and segmented audio into analysis-ready datasets.</li>
+              <li>Co-authored a paper accepted at <strong>Interspeech 2026</strong>, showing top models retain &gt;90% of paralinguistic signal across clinical and public speech datasets.
+                <a class="inline-link" href="https://arxiv.org/abs/2607.22304" target="_blank" rel="noopener">arXiv:2607.22304&nbsp;&nearr;</a></li>
+            </ul>
+            <ul class="tags"><li>Python</li><li>PyTorch</li><li>RunPod</li><li>AWS S3</li><li>Speech ML</li></ul>
+          </div>
+        </article>
+
+        <article class="role">
+          <div class="role-meta">
+            <span class="mono">Jul 2026 – Present</span>
+            <span class="muted">Remote</span>
+          </div>
+          <div class="role-body">
+            <h3>Open-source Contributor <span class="at">· Alan Turing Institute, OpenFinGym&nbsp;2</span></h3>
+            <ul>
+              <li>OpenFinGym 2 is an open-source pipeline that generates finance ML tasks from arXiv papers, used to benchmark and train LLM agents.</li>
+              <li>Built its <strong>task-critic stage</strong>: rule-based checks plus an LLM review of consistency, completeness and data availability gate each candidate task before code generation.</li>
+            </ul>
+            <ul class="tags"><li>Python</li><li>LLM agents</li><li>Benchmarking</li></ul>
+            <a class="inline-link" href="https://github.com/DeepIntoStreams/OpenFinGym2" target="_blank" rel="noopener">View repository&nbsp;&nearr;</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section section-alt" id="projects">
+      <div class="wrap">
+        <header class="section-head">
+          <span class="section-num">02</span>
+          <h2>Projects</h2>
+          <p class="section-sub">Selected work from <a href="https://github.com/colelooney" target="_blank" rel="noopener">github.com/colelooney</a>.</p>
+        </header>
+
+        <div class="cards">
+          <a class="card card-feature" href="https://github.com/colelooney/MonteCarloOptionPricer" target="_blank" rel="noopener">
+            <div class="card-top"><span class="lang lang-cpp">C++</span><span class="card-arrow">&nearr;</span></div>
+            <h3>Monte Carlo Option Pricer</h3>
+            <p>Prices European, Asian, barrier and binary options under GBM and Merton jump-diffusion, with antithetic variates (~2&times; variance reduction), portfolio construction with shorting, and VaR/CVaR.</p>
+            <p class="card-note">Checked against Black-Scholes, in-out barrier parity and put-call parity, which runs on every execution.</p>
+            <ul class="tags"><li>Monte Carlo</li><li>Derivatives</li><li>Risk</li></ul>
+          </a>
+
+          <a class="card" href="https://github.com/colelooney/ExecSim" target="_blank" rel="noopener">
+            <div class="card-top"><span class="lang lang-py">Python</span><span class="card-arrow">&nearr;</span></div>
+            <h3>ExecSim</h3>
+            <p>A limit order book and execution-algorithm simulator. Price-time-priority matching engine with O(1) add/cancel, building toward Hawkes order flow, TWAP/VWAP/POV, Almgren-Chriss and an RL liquidation agent.</p>
+            <ul class="tags"><li>Market microstructure</li><li>Execution</li><li>In progress</li></ul>
+          </a>
+
+          <a class="card" href="https://github.com/colelooney/Financial-Ising-Model" target="_blank" rel="noopener">
+            <div class="card-top"><span class="lang lang-py">Python</span><span class="card-arrow">&nearr;</span></div>
+            <h3>Financial Ising Model</h3>
+            <p>Models herding in markets as spins on a coupling network calibrated from correlations of 200 US large caps, with volatility feedback, to reproduce stylized facts of returns.</p>
+            <p class="card-note">Also an experiment in AI-assisted research: every prompt, decision and check is logged, and a specified test suite grew coverage from 20 to 132 tests.</p>
+            <ul class="tags"><li>Statistical physics</li><li>Numba</li><li>pytest</li></ul>
+          </a>
+
+          <a class="card" href="https://github.com/colelooney/SH-Project" target="_blank" rel="noopener">
+            <div class="card-top"><span class="lang lang-py">Python</span><span class="card-arrow">&nearr;</span></div>
+            <h3>CP Violation with Deep Learning</h3>
+            <p>DNN and GNN classifiers on ~550k simulated LHC diboson events (&ell;&ell;qq) to probe CP-violating effects. Full pipeline from HDF5 preprocessing to ROC and weighted-histogram evaluation.</p>
+            <ul class="tags"><li>PyTorch</li><li>GNN</li><li>Particle physics</li></ul>
+          </a>
+
+          <a class="card" href="https://github.com/colelooney/APAC-Regime-Model" target="_blank" rel="noopener">
+            <div class="card-top"><span class="lang lang-nb">Jupyter</span><span class="card-arrow">&nearr;</span></div>
+            <h3>APAC Regime Model</h3>
+            <p>Return-distribution study of the Hang Seng and HSCEI against the S&amp;P 500 since 2000: fat tails, stationarity tests and extreme-value (GPD) fits.</p>
+            <ul class="tags"><li>Time series</li><li>Tail risk</li></ul>
+          </a>
+
+          <a class="card" href="https://github.com/colelooney/vector_backtester" target="_blank" rel="noopener">
+            <div class="card-top"><span class="lang lang-py">Python</span><span class="card-arrow">&nearr;</span></div>
+            <h3>Vectorized Backtester</h3>
+            <p>A lightweight, vectorized backtesting engine for quickly evaluating systematic trading strategies.</p>
+            <ul class="tags"><li>pandas</li><li>Backtesting</li></ul>
+          </a>
+
+          <a class="card" href="https://github.com/colelooney/ModellingAndVisualization" target="_blank" rel="noopener">
+            <div class="card-top"><span class="lang lang-py">Python</span><span class="card-arrow">&nearr;</span></div>
+            <h3>Modelling &amp; Visualization</h3>
+            <p>Ising model simulation, Conway's Game of Life, SIRS epidemic dynamics and a PDE solver, built for Edinburgh's computational physics course.</p>
+            <ul class="tags"><li>Simulation</li><li>NumPy</li><li>SciPy</li></ul>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESEARCH -->
+    <section class="section" id="research">
+      <div class="wrap">
+        <header class="section-head">
+          <span class="section-num">03</span>
+          <h2>Research &amp; Competitions</h2>
+        </header>
+
+        <article class="role">
+          <div class="role-meta">
+            <span class="mono">Sep 2025 – Dec 2025</span>
+            <span class="muted">University of Edinburgh</span>
+          </div>
+          <div class="role-body">
+            <h3>Simulation-Based Inference in Search for CP-Violating Effects in Diboson Production</h3>
+            <ul>
+              <li>Built a Python/PyTorch pipeline on ~550k simulated LHC events, comparing a DNN and a GNN on held-out data. Only the DNN found signal (AUC 0.515 vs 0.50).</li>
+              <li>Constructed an ML-based observable that exposes a weak aggregate asymmetry, barely visible in any single event, and confirmed with control samples that it was not an artifact.</li>
+              <li>Presented findings to the <strong>ATLAS collaboration at CERN</strong>.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="role">
+          <div class="role-meta">
+            <span class="mono">Apr 2025</span>
+            <span class="muted">Hong Kong</span>
+          </div>
+          <div class="role-body">
+            <h3>IMC Prosperity Algorithmic Trading Competition</h3>
+            <ul>
+              <li>Engineered and backtested a mean-reversion pairs-trading strategy on ETFs and a market-making strategy using ARIMA and rolling-mean time-series techniques.</li>
+              <li>Ranked ~400th globally and <strong>8th in Hong Kong</strong> after Round 1, among ~13,500 participants.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="role">
+          <div class="role-meta">
+            <span class="mono">Sep 2023 – Jul 2024</span>
+            <span class="muted">HYPED, Edinburgh</span>
+          </div>
+          <div class="role-body">
+            <h3>Hyperloop Tube Pressure Optimization</h3>
+            <ul>
+              <li>Led an 11-person team modeling hyperloop vacuum-pump energy against pod drag.</li>
+              <li>Estimated an optimal tube pressure of 500–1,000 Pa versus the 100 Pa proposal, for ~70% lower modeled energy. Presented at European Hyperloop Week 2024.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="section section-alt" id="education">
+      <div class="wrap">
+        <header class="section-head">
+          <span class="section-num">04</span>
+          <h2>Education</h2>
+        </header>
+
+        <ol class="timeline">
+          <li>
+            <span class="mono">Jan 2027 – Jan 2028 (expected)</span>
+            <h3>University of California, Berkeley, Haas School of Business</h3>
+            <p>Master of Financial Engineering · Berkeley, CA</p>
+          </li>
+          <li>
+            <span class="mono">Graduated Jul 2026</span>
+            <h3>The University of Edinburgh</h3>
+            <p>BSc (Hons) Physics, <strong>First Class</strong> · Edinburgh, UK</p>
+            <p class="muted">Year 1 and Year 2 Certificates of Merit; Physics and Astronomy Career Development Scholarship (2025).</p>
+          </li>
+          <li>
+            <span class="mono">Spring 2025</span>
+            <h3>The University of Hong Kong</h3>
+            <p>Academic Exchange · Hong Kong</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section" id="skills">
+      <div class="wrap">
+        <header class="section-head">
+          <span class="section-num">05</span>
+          <h2>Skills</h2>
+        </header>
+
+        <div class="skills">
+          <div class="skill-group">
+            <h3>Programming &amp; ML</h3>
+            <ul class="tags"><li>Python</li><li>NumPy</li><li>pandas</li><li>PyTorch</li><li>scikit-learn</li><li>SciPy</li><li>Numba</li><li>C++</li><li>SQL</li><li>R</li></ul>
+          </div>
+          <div class="skill-group">
+            <h3>Mathematics</h3>
+            <ul class="tags"><li>Stochastic processes</li><li>Monte Carlo methods</li><li>Linear algebra</li><li>Numerical methods</li><li>Time-series analysis</li><li>Probability theory</li></ul>
+          </div>
+          <div class="skill-group">
+            <h3>Finance</h3>
+            <ul class="tags"><li>Black-Scholes</li><li>Binomial trees</li><li>Options Greeks</li><li>Delta hedging</li><li>No-arbitrage pricing</li><li>VaR / CVaR</li></ul>
+          </div>
+          <div class="skill-group">
+            <h3>Languages</h3>
+            <ul class="tags"><li>English (native)</li><li>Cantonese (conversational)</li><li>Spanish (elementary)</li></ul>
+          </div>
+        </div>
+
+        <p class="interests"><span class="mono">Outside work</span> Travel, cooking, specialty coffee, tennis, guitar, classical literature and Bong Joon-ho films.</p>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+      <div class="wrap contact-inner">
+        <h2>Let's talk.</h2>
+        <p>I'm interested in quantitative research, trading and ML roles. The quickest way to reach me is email.</p>
+        <ul class="hero-links">
+          <li><a class="btn btn-primary" href="mailto:colelooney@berkeley.edu">colelooney@berkeley.edu</a></li>
+          <li><a class="btn" href="https://www.linkedin.com/in/cole-looney" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a class="btn" href="https://github.com/colelooney" target="_blank" rel="noopener">GitHub</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <span>&copy; <span id="year">2026</span> Cole Looney</span>
+      <span class="muted">US Citizen · Berkeley, CA</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
